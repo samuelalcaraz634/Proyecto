@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Bolsa de Trabajo</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/asp_presentaciones.styles.css" asp-append-version="true" />
+</head>
+    <body>
+    <!-- background layers -->
+    <div class="hero-bg"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" asp-area="" asp-page="/Index">
+                    BOLSA DE TRABAJO<span>Trabajo</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#mainNav" aria-controls="mainNav"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav flex-grow-1 ms-3 gap-1">
+
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-page="/Index">Inicio</a>
+                        </li>
+
+                        <!-- Personas -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                               data-bs-toggle="dropdown" aria-expanded="false">
+                                Personas
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><span class="dropdown-header">Candidatos</span></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/CandidatosHTML">Candidatos</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/HojasdeVidaHTML">Hojas de Vida</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/CertificacionesHTML">Certificaciones</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/EstudiosHTML">Estudios</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/ExperienciasHTML">Experiencias</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/ReferenciasLaboralesHTML">Referencias Laborales</a></li>
+                                <li><hr class="dropdown-divider" /></li>
+                                <li><span class="dropdown-header">Usuarios &amp; Roles</span></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/UsuariosHTML">Usuarios</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/RolesHTML">Roles</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Empresas -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                               data-bs-toggle="dropdown" aria-expanded="false">
+                                Empresas
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" asp-page="/Ventanas/EmpresasHTML">Empresas</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/EmpresaPlanesHTML">Empresa Planes</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/PagosHTML">Pagos</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Empleo -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                               data-bs-toggle="dropdown" aria-expanded="false">
+                                Empleo
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" asp-page="/Ventanas/VacantesHTML">Vacantes</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/PostulacionesHTML">Postulaciones</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/EntrevistasHTML">Entrevistas</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/ContratosHTML">Contratos</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/FavoritosHTML">Favoritos</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Catálogos -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                               data-bs-toggle="dropdown" aria-expanded="false">
+                                Catálogos
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" asp-page="/Ventanas/CategoriasHTML">Categorías</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/HabilidadesHTML">Habilidades</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/IdiomasHTML">Idiomas</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/PlanesHTML">Planes</a></li>
+                                <li><hr class="dropdown-divider" /></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/CandidatoHabilidadesHTML">Candidato Habilidades</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/CandidatoIdiomasHTML">Candidato Idiomas</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Comunicación -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                               data-bs-toggle="dropdown" aria-expanded="false">
+                                Comunicación
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" asp-page="/Ventanas/MensajesHTML">Mensajes</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/NotificacionesHTML">Notificaciones</a></li>
+                                <li><a class="dropdown-item" asp-page="/Ventanas/ReportesHTML">Reportes</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2026 - Bolsa de Trabajo - <a asp-area="" asp-page="/Privacy">Privacy</a>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

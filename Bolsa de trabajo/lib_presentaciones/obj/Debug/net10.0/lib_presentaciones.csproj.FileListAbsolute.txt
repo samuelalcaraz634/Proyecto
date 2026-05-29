@@ -1,0 +1,15 @@
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\bin\Debug\net10.0\lib_presentaciones.deps.json
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\bin\Debug\net10.0\lib_presentaciones.dll
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\bin\Debug\net10.0\lib_presentaciones.pdb
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\bin\Debug\net10.0\lib_servicios.dll
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\bin\Debug\net10.0\lib_servicios.pdb
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\obj\Debug\net10.0\lib_presentaciones.csproj.AssemblyReference.cache
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\obj\Debug\net10.0\lib_presentaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\obj\Debug\net10.0\lib_presentaciones.AssemblyInfoInputs.cache
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\obj\Debug\net10.0\lib_presentaciones.AssemblyInfo.cs
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\obj\Debug\net10.0\lib_presentaciones.csproj.CoreCompileInputs.cache
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\obj\Debug\net10.0\lib_pres.F3664F89.Up2Date
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\obj\Debug\net10.0\lib_presentaciones.dll
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\obj\Debug\net10.0\refint\lib_presentaciones.dll
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\obj\Debug\net10.0\lib_presentaciones.pdb
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_presentaciones\obj\Debug\net10.0\ref\lib_presentaciones.dll

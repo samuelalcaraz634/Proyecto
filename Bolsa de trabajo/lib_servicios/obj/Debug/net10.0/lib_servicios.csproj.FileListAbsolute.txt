@@ -1,0 +1,12 @@
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\bin\Debug\net10.0\lib_servicios.deps.json
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\bin\Debug\net10.0\lib_servicios.dll
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\bin\Debug\net10.0\lib_servicios.pdb
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\obj\Debug\net10.0\lib_servicios.csproj.AssemblyReference.cache
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\obj\Debug\net10.0\lib_servicios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\obj\Debug\net10.0\lib_servicios.AssemblyInfoInputs.cache
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\obj\Debug\net10.0\lib_servicios.AssemblyInfo.cs
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\obj\Debug\net10.0\lib_servicios.csproj.CoreCompileInputs.cache
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\obj\Debug\net10.0\lib_servicios.dll
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\obj\Debug\net10.0\refint\lib_servicios.dll
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\obj\Debug\net10.0\lib_servicios.pdb
+C:\Users\steva\Desktop\Bolsa de trabajo\lib_servicios\obj\Debug\net10.0\ref\lib_servicios.dll

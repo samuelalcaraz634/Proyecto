@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\steva\\desktop\\bolsa de trabajo\\asp_presentaciones\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\steva\\desktop\\bolsa de trabajo\\asp_presentaciones\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\steva\\desktop\\bolsa de trabajo\\asp_presentaciones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\steva\\desktop\\bolsa de trabajo\\asp_presentaciones\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\steva\\desktop\\bolsa de trabajo\\asp_presentaciones\\pages\\ventanas\\empresashtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\ventanas\\empresashtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\steva\\desktop\\bolsa de trabajo\\asp_presentaciones\\pages\\ventanas\\vacanteshtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\ventanas\\vacanteshtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\steva\\desktop\\bolsa de trabajo\\asp_presentaciones\\pages\\ventanas\\candidatoshtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\ventanas\\candidatoshtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\steva\\desktop\\bolsa de trabajo\\asp_presentaciones\\pages\\ventanas\\candidatoshtml.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\ventanas\\candidatoshtml.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|c:\\users\\steva\\desktop\\bolsa de trabajo\\asp_presentaciones\\pages\\ventanas\\candidatohabilidadeshtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C2EEB464-A11E-44D2-A176-17DFD5FE0B1B}|asp_presentaciones\\asp_presentaciones.csproj|solutionrelative:asp_presentaciones\\pages\\ventanas\\candidatohabilidadeshtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFCFBD21-9721-49EE-A548-BFBE1871B813}|lib_servicios\\lib_servicios.csproj|c:\\users\\steva\\desktop\\bolsa de trabajo\\lib_servicios\\modelos\\auditorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFCFBD21-9721-49EE-A548-BFBE1871B813}|lib_servicios\\lib_servicios.csproj|solutionrelative:lib_servicios\\modelos\\auditorias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T22:23:44.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Program.cs",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Program.cs",
+              "ToolTip": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Program.cs",
+              "RelativeToolTip": "asp_presentaciones\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T22:22:34.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "asp_presentaciones\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "asp_presentaciones\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-29T21:33:02.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Index.cshtml",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T21:31:10.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VacantesHTML.cshtml",
+              "DocumentMoniker": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Ventanas\\VacantesHTML.cshtml",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Ventanas\\VacantesHTML.cshtml",
+              "ToolTip": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Ventanas\\VacantesHTML.cshtml",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Ventanas\\VacantesHTML.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T21:16:20.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmpresasHTML.cshtml",
+              "DocumentMoniker": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Ventanas\\EmpresasHTML.cshtml",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Ventanas\\EmpresasHTML.cshtml",
+              "ToolTip": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Ventanas\\EmpresasHTML.cshtml",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Ventanas\\EmpresasHTML.cshtml",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T21:15:26.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CandidatoHabilidadesHTML.cshtml",
+              "DocumentMoniker": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Ventanas\\CandidatoHabilidadesHTML.cshtml",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Ventanas\\CandidatoHabilidadesHTML.cshtml",
+              "ToolTip": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Ventanas\\CandidatoHabilidadesHTML.cshtml",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Ventanas\\CandidatoHabilidadesHTML.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T21:10:01.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CandidatosHTML.cshtml",
+              "DocumentMoniker": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Ventanas\\CandidatosHTML.cshtml",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Ventanas\\CandidatosHTML.cshtml",
+              "ToolTip": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Ventanas\\CandidatosHTML.cshtml",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Ventanas\\CandidatosHTML.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAMQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T20:56:33.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CandidatosHTML.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Ventanas\\CandidatosHTML.cshtml.cs",
+              "RelativeDocumentMoniker": "asp_presentaciones\\Pages\\Ventanas\\CandidatosHTML.cshtml.cs",
+              "ToolTip": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\asp_presentaciones\\Pages\\Ventanas\\CandidatosHTML.cshtml.cs",
+              "RelativeToolTip": "asp_presentaciones\\Pages\\Ventanas\\CandidatosHTML.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T20:56:27.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Auditorias.cs",
+              "DocumentMoniker": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\lib_servicios\\modelos\\Auditorias.cs",
+              "RelativeDocumentMoniker": "lib_servicios\\modelos\\Auditorias.cs",
+              "ToolTip": "C:\\Users\\steva\\Desktop\\Bolsa de trabajo\\lib_servicios\\modelos\\Auditorias.cs",
+              "RelativeToolTip": "lib_servicios\\modelos\\Auditorias.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T20:16:40.681Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EntryPointFilePath = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = asp_presentaciones
+build_property.RootNamespace = asp_presentaciones
+build_property.ProjectDir = C:\Users\steva\Desktop\Bolsa de trabajo\asp_presentaciones\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 10.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\steva\Desktop\Bolsa de trabajo\asp_presentaciones
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Emergentes/Mensajes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW1lcmdlbnRlc1xNZW5zYWplcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/CandidatoHabilidadesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcQ2FuZGlkYXRvSGFiaWxpZGFkZXNIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/CandidatoIdiomasHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcQ2FuZGlkYXRvSWRpb21hc0hUTUwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/CandidatosHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcQ2FuZGlkYXRvc0hUTUwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/CategoriasHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcQ2F0ZWdvcmlhc0hUTUwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/CertificacionesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcQ2VydGlmaWNhY2lvbmVzSFRNTC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/ContratosHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcQ29udHJhdG9zSFRNTC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/EmpresaPlanesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcRW1wcmVzYVBsYW5lc0hUTUwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/EmpresasHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcRW1wcmVzYXNIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/EntrevistasHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcRW50cmV2aXN0YXNIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/EstudiosHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcRXN0dWRpb3NIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/ExperienciasHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcRXhwZXJpZW5jaWFzSFRNTC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/FavoritosHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcRmF2b3JpdG9zSFRNTC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/HabilidadesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcSGFiaWxpZGFkZXNIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/HojasdeVidaHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcSG9qYXNkZVZpZGFIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/IdiomasHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcSWRpb21hc0hUTUwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/MensajesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcTWVuc2FqZXNIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/NotificacionesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcTm90aWZpY2FjaW9uZXNIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/PagosHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcUGFnb3NIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/PlanesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcUGxhbmVzSFRNTC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/PostulacionesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcUG9zdHVsYWNpb25lc0hUTUwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/ReferenciasLaboralesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcUmVmZXJlbmNpYXNMYWJvcmFsZXNIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/ReportesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcUmVwb3J0ZXNIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/RolesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcUm9sZXNIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/UsuariosHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcVXN1YXJpb3NIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Ventanas/VacantesHTML.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmVudGFuYXNcVmFjYW50ZXNIVE1MLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/steva/Desktop/Bolsa de trabajo/asp_presentaciones/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-bjmnsk8h1w

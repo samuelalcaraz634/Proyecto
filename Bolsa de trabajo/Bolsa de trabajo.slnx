@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/1.Presentaciones/">
+    <Project Path="asp_presentaciones/asp_presentaciones.csproj" />
+    <Project Path="lib_presentaciones/lib_presentaciones.csproj" />
+  </Folder>
+  <Folder Name="/2.Servicios/">
+    <Project Path="asp_servicios/asp_servicios.csproj" />
+    <Project Path="lib_servicios/lib_servicios.csproj" />
+  </Folder>
+  <Folder Name="/3.Pruebas Unitarias/">
+    <Project Path="Pruebas_Unitarias/Pruebas_Unitarias.csproj" />
+  </Folder>
+</Solution>

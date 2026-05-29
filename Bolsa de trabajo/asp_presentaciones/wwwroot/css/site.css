@@ -1,0 +1,244 @@
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    color: #f0f0f0;
+}
+
+/* ── Navbar ── */
+.navbar {
+    background: rgba(0, 0, 0, 0.45) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    position: relative; /* ← AGREGAR */
+    z-index: 1030; /* ← AGREGAR */
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.3rem;
+    color: #fff !important;
+    letter-spacing: 1px;
+}
+
+    .navbar-brand span {
+        color: #4fc3f7;
+    }
+
+.nav-link {
+    color: rgba(255,255,255,0.85) !important;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+    .nav-link:hover {
+        color: #4fc3f7 !important;
+    }
+
+.dropdown-menu {
+    background: rgba(15, 32, 39, 0.97);
+    border: 1px solid rgba(79,195,247,0.2);
+    border-radius: 10px;
+    z-index: 1031; /* ← AGREGAR */
+}
+
+.dropdown-item {
+    color: rgba(255,255,255,0.8);
+    transition: background 0.2s;
+}
+
+    .dropdown-item:hover {
+        background: rgba(79,195,247,0.15);
+        color: #4fc3f7;
+    }
+
+.dropdown-header {
+    color: #4fc3f7;
+    font-weight: 700;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ── Contenedor principal ── */
+/* ── Contenedor principal ── */
+.container main {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(8px);
+    border-radius: 16px;
+    padding: 2rem;
+    margin-top: 1.5rem;
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #f0f0f0;
+    position: relative; /* ← AGREGAR */
+    z-index: 0; /* ← AGREGAR */
+}
+
+/* ── Títulos dentro del contenido ── */
+h3 {
+    color: #4fc3f7;
+    font-weight: 700;
+}
+
+/* ── Tablas ── */
+.table {
+    color: #f0f0f0 !important;
+}
+
+    .table thead th {
+        background: rgba(79,195,247,0.2);
+        color: #4fc3f7;
+        border-color: rgba(255,255,255,0.1);
+    }
+
+    .table td, .table th {
+        border-color: rgba(255,255,255,0.08);
+    }
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+    background: rgba(255,255,255,0.04);
+    color: #f0f0f0;
+}
+
+.table-hover > tbody > tr:hover > * {
+    background: rgba(79,195,247,0.12);
+    color: #fff;
+}
+
+/* ── Cards de formulario ── */
+.card {
+    background: rgba(255,255,255,0.08) !important;
+    border: 1px solid rgba(255,255,255,0.12) !important;
+    color: #f0f0f0 !important;
+}
+
+.form-control {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+}
+
+    .form-control:focus {
+        background: rgba(255,255,255,0.15);
+        border-color: #4fc3f7;
+        color: #fff;
+        box-shadow: 0 0 0 0.2rem rgba(79,195,247,0.25);
+    }
+
+    .form-control[readonly] {
+        background: rgba(255,255,255,0.05) !important;
+        color: #aaa;
+    }
+
+.col-form-label {
+    color: #ccc;
+}
+
+/* ── Footer ── */
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    line-height: 60px;
+    background: rgba(0,0,0,0.3);
+    color: rgba(255,255,255,0.5);
+    border-top: 1px solid rgba(255,255,255,0.08) !important;
+}
+
+    .footer a {
+        color: #4fc3f7;
+    }
+
+/* ── HOME página ── */
+.home-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 1rem;
+}
+
+.home-hero-content {
+    text-align: center;
+    max-width: 900px;
+}
+
+.home-logo-circle {
+    font-size: 4rem;
+    background: rgba(79,195,247,0.15);
+    border: 2px solid rgba(79,195,247,0.4);
+    border-radius: 50%;
+    width: 110px;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+}
+
+.home-title {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.home-subtitle {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-cards {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.home-card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(79,195,247,0.25);
+    border-radius: 16px;
+    padding: 2rem 1.5rem;
+    width: 230px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+    .home-card:hover {
+        transform: translateY(-5px);
+        border-color: #4fc3f7;
+    }
+
+.home-card-icon {
+    font-size: 2.2rem;
+    display: block;
+    margin-bottom: 0.8rem;
+}
+
+.home-card h5 {
+    color: #4fc3f7;
+    font-weight: 700;
+}
+
+.home-card p {
+    color: rgba(255,255,255,0.6);
+    font-size: 0.88rem;
+}
